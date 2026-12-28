@@ -22,7 +22,7 @@ More is on the way, once I've taken the private parts out.
 
 ## How I work
 
-I build with Claude Code and Cursor. I decide what to build, test it and write down what went wrong. I keep a person in charge of anything that goes public or costs money.
+I build with Claude Code and Cursor mainly among other tools. I decide what to build, test it and write down what went wrong. I keep a person in charge of anything that goes public or costs money.
 
 ## Right now
 
