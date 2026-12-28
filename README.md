@@ -1,6 +1,10 @@
 # Hi, I'm Ion
 
-I work in construction quality by day and build automations and AI agents in the evenings. I started because I was tired of copying the same numbers between spreadsheets, and I never really stopped.
+By day I check the quality of work on building sites. In the evenings I build automations and AI agents.
+
+It started because I was tired of copying the same numbers between spreadsheets. Then I began testing new AI tools, one after another, and I never really stopped. I learn by building the thing, breaking it and working out why.
+
+Away from the screen I still make things: frames for my diecast cars, 3D prints, laser engraving. Next is a small electronic board to go with the car collection.
 
 I'm in Leicestershire, UK. I speak English, Romanian, Spanish and some Italian.
 
