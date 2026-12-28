@@ -18,7 +18,7 @@ I keep testing and improving these, so each one says where it stands.
 |---|---|---|
 | [Money stuck](https://github.com/itdsomesan/ops-automation-demo) | Finds finished jobs nobody billed, and answers questions about them in a chat. [Open the live dashboard](https://itdsomesan.github.io/ops-automation-demo/) | **Ready to try.** Every number is checked on Windows, Linux and Mac |
 | [Shared brain](https://github.com/itdsomesan/shared-brain) | One folder that Claude Code, Cursor and Codex all read and write, so you stop copying between them. [See how it works](https://itdsomesan.github.io/shared-brain/) | **Ready to try.** Checked on Windows, Linux and Mac. Phone and cloud use still being tested |
-| [rag-demo](https://github.com/itdsomesan/rag-demo) | Ask questions about your own documents. Every answer comes with its source and a quote. Runs on your own computer | **Still testing.** It works on small examples. A simpler version for everyone is on the way |
+| [Ask my documents](https://github.com/itdsomesan/ask-my-documents) | Ask questions about your own files. Every answer shows where it came from. Runs on your own computer. [See real answers](https://itdsomesan.github.io/ask-my-documents/) | **Ready to try** with the lighter model, checked on Windows, Linux and Mac. The bigger model is still being tested |
 
 More is on the way, once I've taken the private parts out.
 
