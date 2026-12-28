@@ -23,6 +23,7 @@ I keep testing and improving these, so each one says where it stands.
 | [Money stuck](https://github.com/itdsomesan/ops-automation-demo) | Finds finished jobs nobody billed, and answers questions about them in a chat. [Open the live dashboard](https://itdsomesan.github.io/ops-automation-demo/) | **Ready to try.** Every number is checked on Windows, Linux and Mac |
 | [Shared brain](https://github.com/itdsomesan/shared-brain) | One folder that Claude Code, Cursor and Codex all read and write, so you stop copying between them. [See how it works](https://itdsomesan.github.io/shared-brain/) | **Ready to try.** Checked on Windows, Linux and Mac. Phone and cloud use still being tested |
 | [Ask my documents](https://github.com/itdsomesan/ask-my-documents) | Ask questions about your own files. Every answer shows where it came from. Runs on your own computer. [See real answers](https://itdsomesan.github.io/ask-my-documents/) | **Ready to try.** The lighter model was checked on Windows, Linux and Mac, the bigger one on Linux. It's the small version of a system I built |
+| [Four n8n workflows](https://github.com/itdsomesan/ready-made-workflows) | Tells you when something breaks or a new row lands, gives AI agents safe tools that only read, and emails a weekly summary | **Ready to try.** All four checked in a real n8n and Baserow. A real Google Sheet still to be tested |
 
 More is on the way, once I've taken the private parts out.
 
