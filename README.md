@@ -12,11 +12,13 @@ I'm in Leicestershire, UK. I speak English, Romanian, Spanish and some Italian.
 
 ## Have a look
 
-| Project | What it does |
-|---|---|
-| [Money stuck](https://github.com/itdsomesan/ops-automation-demo) | Finds finished jobs nobody billed, and answers questions about them in a chat. [Open the live dashboard](https://itdsomesan.github.io/ops-automation-demo/) |
-| [Shared brain](https://github.com/itdsomesan/shared-brain) | One folder that Claude Code, Cursor and Codex all read and write, so you stop copying between them. [See how it works](https://itdsomesan.github.io/shared-brain/) |
-| [rag-demo](https://github.com/itdsomesan/rag-demo) | Ask questions about your own documents. Every answer comes with its source and a quote. Runs on your own computer |
+I keep testing and improving these, so each one says where it stands.
+
+| Project | What it does | Where it stands |
+|---|---|---|
+| [Money stuck](https://github.com/itdsomesan/ops-automation-demo) | Finds finished jobs nobody billed, and answers questions about them in a chat. [Open the live dashboard](https://itdsomesan.github.io/ops-automation-demo/) | **Ready to try.** Every number is checked on Windows, Linux and Mac |
+| [Shared brain](https://github.com/itdsomesan/shared-brain) | One folder that Claude Code, Cursor and Codex all read and write, so you stop copying between them. [See how it works](https://itdsomesan.github.io/shared-brain/) | **Ready to try.** Checked on Windows, Linux and Mac. Phone and cloud use still being tested |
+| [rag-demo](https://github.com/itdsomesan/rag-demo) | Ask questions about your own documents. Every answer comes with its source and a quote. Runs on your own computer | **Still testing.** It works on small examples. A simpler version for everyone is on the way |
 
 More is on the way, once I've taken the private parts out.
 
