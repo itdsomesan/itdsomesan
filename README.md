@@ -28,6 +28,20 @@ I keep testing and improving these, so each one says where it stands.
 
 More is on the way, once I've taken the private parts out.
 
+## Voice agents
+
+**Sam answers the phone and books meetings.** Sam finds a free time in the calendar and books it while the caller is still on the line. I'm on version 13, and I keep improving it from what goes wrong on calls. In the latest version:
+
+- Sam spells your email back and waits for a yes. An earlier one took a correction without checking it
+- Sam only says "you're booked" when the booking has really gone through
+- Sam asks before sending a text
+
+Built with Dograh, Twilio, n8n, Calendly and Baserow.
+
+I also built chat and voice agents in Voiceflow for a restaurant, a flower shop and a reception desk.
+
+The code is private, because it's connected to my own phone and calendar. Ask me and I'll show you.
+
 ## How I work
 
 I build with Claude Code and Cursor mainly among other tools. I decide what to build, test it and write down what went wrong. I keep a person in charge of anything that goes public or costs money.
